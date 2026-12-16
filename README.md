@@ -25,5 +25,8 @@ StarIcarus is an L1 Rocket powered by a H169WS-13A High Power Rocket Motor. It w
 - ASL Alt: 57 ft (17.4 m)
 - Temp.: 109.2 °F (42.9 °C)
 
+### OpenRocket Simulation
+<img width="836" height="287" alt="OpenRocketSim" src="https://github.com/user-attachments/assets/7214a88d-ff31-4344-b258-9d6a59975ed9" />
+
 ### L1 Rocket: Bare Assembled Form
 <img width="3299" height="1541" alt="l1RocketAssembled" src="https://github.com/user-attachments/assets/7b1d5076-21f5-4ccf-8971-d1808a8edec9" />
